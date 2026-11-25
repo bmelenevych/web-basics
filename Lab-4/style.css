@@ -8,3 +8,8 @@ body {
   flex-direction: column;
   gap: 1em;
 }
+
+.drinks {
+  display: flex;
+  flex-direction: column;
+}
